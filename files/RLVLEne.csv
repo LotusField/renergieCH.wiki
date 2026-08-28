@@ -1,0 +1,18 @@
+Article,Alinéa,Lettre,Question,Type,Testé par le programme,Alerte
+3,1,b,transformation,bool,Applicabilité du programme,
+3,1,b,changement d’affectation,bool,Applicabilité du programme,
+3,1,c,"mise en oeuvre de nouvelles installations du bâtiment destinées à la production et à la distribution de chaleur, de froid, d'eau chaude sanitaire, d'air, de vapeur d'eau ou d'électricité ",bool,Applicabilité du programme,
+3,1,d,remplacement ou à la modification des installations du bâtiment ,bool,Applicabilité du programme,
+3,3,a,surélévation du bâtiment ,bool,Exigences énergétiques,
+3,3,b,constructions annexes ,bool,Exigences énergétiques,
+3,3,c,"transformations conséquentes pouvant s'apparenter à une nouvelle construction, notamment lorsque les murs intérieurs et les dalles sont évacués ",bool,Exigences énergétiques,
+12,1,,nouvelle installation productrice d'électricité à partir de combustibles fossiles ou renouvelables ou transformation importante d'installation existante,bool,Nécessité autorisation,
+12,2,a,"alimente des équipements qui ne peuvent pas être raccordés au réseau public de distribution d'électricité et pour lesquels l'utilisation d'une énergie renouvelable, telle que le solaire, l'éolien ou l'hydraulique, n'est pas possible à un coût raisonnable ",bool,Légalité,
+12,2,b,installation de secours dont la durée de fonctionnement est inférieure à 50 heures par an ,bool,Légalité,
+12,2,c,installations alimentées avec des combustibles fossiles destinées à des besoins de chaleur domestique ,bool,Légalité,la chaleur produite doit être utilisée complètement et conformément à l'état de la technique 
+12,2,d,installations alimentées avec des combustibles fossiles d'une capacité de combustion nominale supérieure ou égale à 500 kWPCI destinées à des besoins industriels ,bool,Légalité,préalablement la preuve que l'intégration énergétique est optimisée compte tenu des opportunités rentables de récupération de chaleur 
+12,2,e,installations alimentées avec des combustibles renouvelables ,bool,Légalité,le taux de récupération de la chaleur doit être au moins égal au taux de récupération donnant droit à une rétribution au sens de la loi fédérale sur l'énergie et de son ordonnance  
+12,2,f,"installation agricole, dont la part de cosubstrats non agricoles est inférieure ou égale à 20% et dont le raccordement au réseau public de gaz ou la valorisation de la chaleur ne sont pas possibles avec un investissement raisonnable ",bool,Légalité,
+12,4,,petites installations alimentant en chaleur des habitations individuelles,bool,Nécessité autorisation,doivent cependant satisfaire aux conditions mentionnées aux lettres c) et e) 
+16,1,,installations comportant un ou des générateurs de chaleur et de froid d'une puissance supérieure à 20 kW thermiques ainsi que les installations de ventilation et climatisation d'une puissance propulsive supérieure à 10 kW ,bool,Nécessité de monitoring énergétique,
+17,1,,Installation ou remplacement pompe à chaleur,bool,Respect du réglement cantonal sur l’utilisation des pompes à chaleur,
