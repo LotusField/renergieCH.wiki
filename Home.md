@@ -8,6 +8,6 @@ Le but de cette section est de répertorier, article par article, l'ensemble des
 
 # Comment contribuer
 Par ordre de priorité (liste évoluant au cours du temps):
-1. Compléter les questions à adresser à l'utilisateur·rice dans ce [tableur](files/RLVLEne.csv) (Voir [chapitre](#RLVLEne) correspondant)
+1. Compléter les questions à adresser à l'utilisateur·rice dans ce [tableur](files/RLVLEne.csv) (Voir [chapitre](#RLVLEne) correspondant). Pour ce faire, cloner ce dépot de wiki et accéder au dossier `files` contenant le dit tableur.
 2. Création d'une classe permettant de charger le CSV et de stocker son contenu dans des tableau unidimensionnel de chaines de caractères.
 3. Fonctionnalités de base de la fenêtre principale (ruban supérieur)
